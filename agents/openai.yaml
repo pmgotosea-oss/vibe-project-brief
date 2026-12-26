@@ -1,0 +1,4 @@
+interface:
+  display_name: "开工前四件事"
+  short_description: "从项目想法分析实际需求，发现关键缺口，解释功能取舍并明确第一版范围"
+  default_prompt: "请用 $vibe-project-brief 分析这个项目想法，帮我明确实际目标和功能取舍，关键缺口先问，再整理第一版需求。"
