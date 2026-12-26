@@ -1,4 +1,4 @@
-# 开工前四件事 · vibe-project-brief
+# vibecoding需求梳理 · vibe-project-brief
 
 一个用于 Vibe Coding 开工前梳理需求的中文 Agent Skill。把一句想法、一串功能愿望或已有项目，整理成可交给 AI 开发的第一版需求。
 
